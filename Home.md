@@ -1,4 +1,4 @@
-Welcome to **Hitagi Reader** - the open-source open source cross-platform image and manga viewer.
+Welcome to **Hitagi Reader** - the open source cross-platform image and manga viewer.
 
 1. What Is Hitagi Reader?
 1. What Is Hitagi Reader For?
