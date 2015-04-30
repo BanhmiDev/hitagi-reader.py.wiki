@@ -14,11 +14,10 @@ Hitagi Reader provides the following:
 * Ease the way how images can be viewed.
 * Organize/favorite frequently used directories.
 * Customize the viewport.
-* Customize all necessary hotkeys.
+* Customize hotkeys to your liking.
+* Slideshow function.
 
 Planned features:
-* Slideshow function
-* Password protection*
 * Online picture upload and search*
 * Manga service integration*
 
