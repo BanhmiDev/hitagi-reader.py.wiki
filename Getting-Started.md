@@ -3,16 +3,18 @@
 1. Building
 
 ## Getting Binaries
-Grab the latest release from [here](https://github.com/gimu/hitagi-reader/releases) by choosing your operating system.
+Grab the [latest release](https://github.com/gimu/hitagi-reader/releases) for your operating system.
 
 ## Building
-Building should be easy as it is. Make sure to have the mentioned dependencies ready.
 ### Dependencies
 Hitagi Reader utilizes the [PyQt5](http://www.riverbankcomputing.co.uk/software/pyqt/download5) libraries.          
-No more dependencies other than >=[Python3](https://www.python.org/) is needed to built from source.
+No more dependencies other than [Python 3](https://www.python.org/) is needed to build from source.             
+
+Note: Older python versions have not been tested yet, but should not differ much.                     
+Backward-compatibility patches will be deployed in the near future.
 
 ### Source Code
-Firstly clone the whole project from the master-branch.                  
+Clone the whole project from the master-branch.                  
 `git clone https://github.com/gimu/hitagi-reader.git`                    
 
-Run `Hitagi.py` to start the application.
+Run `python Hitagi.py` to start the application.
